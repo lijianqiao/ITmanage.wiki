@@ -43,7 +43,6 @@ sudo sh Anaconda3-2023.09-0-Linux-x86_64.sh
 ```bash
 source programfiles/anaconda3/bin/activate
 ```
-![img_6.png](img_6.png)
 * anaconda 换源已经envs路径和pkgs路径
 1. [x] 创建或编辑 ~/.condarc 文件
 ```bash
